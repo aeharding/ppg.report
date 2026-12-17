@@ -27,23 +27,23 @@ importers:
         specifier: ^2.1.8
         version: 2.1.8(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@fortawesome/fontawesome-pro':
-        specifier: ^5.15.4
-        version: 5.15.4
+        specifier: https://harding.dev/vendor/fa-5.15.4/fontawesome-pro-5.15.4.tgz
+        version: https://harding.dev/vendor/fa-5.15.4/fontawesome-pro-5.15.4.tgz
       '@fortawesome/fontawesome-svg-core':
         specifier: ~1.2.36
         version: 1.2.36
       '@fortawesome/pro-duotone-svg-icons':
-        specifier: ^5.15.4
-        version: 5.15.4
+        specifier: https://harding.dev/vendor/fa-5.15.4/pro-duotone-svg-icons-5.15.4.tgz
+        version: https://harding.dev/vendor/fa-5.15.4/pro-duotone-svg-icons-5.15.4.tgz
       '@fortawesome/pro-light-svg-icons':
-        specifier: ^5.15.4
-        version: 5.15.4
+        specifier: https://harding.dev/vendor/fa-5.15.4/pro-light-svg-icons-5.15.4.tgz
+        version: https://harding.dev/vendor/fa-5.15.4/pro-light-svg-icons-5.15.4.tgz
       '@fortawesome/pro-regular-svg-icons':
-        specifier: ^5.15.4
-        version: 5.15.4
+        specifier: https://harding.dev/vendor/fa-5.15.4/pro-regular-svg-icons-5.15.4.tgz
+        version: https://harding.dev/vendor/fa-5.15.4/pro-regular-svg-icons-5.15.4.tgz
       '@fortawesome/pro-solid-svg-icons':
-        specifier: ^5.15.4
-        version: 5.15.4
+        specifier: https://harding.dev/vendor/fa-5.15.4/pro-solid-svg-icons-5.15.4.tgz
+        version: https://harding.dev/vendor/fa-5.15.4/pro-solid-svg-icons-5.15.4.tgz
       '@fortawesome/react-fontawesome':
         specifier: ^0.2.6
         version: 0.2.6(@fortawesome/fontawesome-svg-core@1.2.36)(react@19.2.5)
@@ -1033,28 +1033,33 @@ packages:
     resolution: {integrity: sha512-a/7BiSgobHAgBWeN7N0w+lAhInrGxksn13uK7231n2m8EDPE3BMCl9NZLTGrj9ZXfCmC6LM0QLqXidIizVQ6yg==}
     engines: {node: '>=6'}
 
-  '@fortawesome/fontawesome-pro@5.15.4':
-    resolution: {integrity: sha512-ApOqpDdKgA79xfLZH3B5PucZxj+TZyQUSrZ4bKkbJCR+zjmveQ4/gp/uXc5bNNhsdtJUy16BYJ/lAVydca2Y5Q==}
+  '@fortawesome/fontawesome-pro@https://harding.dev/vendor/fa-5.15.4/fontawesome-pro-5.15.4.tgz':
+    resolution: {integrity: sha512-ApOqpDdKgA79xfLZH3B5PucZxj+TZyQUSrZ4bKkbJCR+zjmveQ4/gp/uXc5bNNhsdtJUy16BYJ/lAVydca2Y5Q==, tarball: https://harding.dev/vendor/fa-5.15.4/fontawesome-pro-5.15.4.tgz}
+    version: 5.15.4
     engines: {node: '>=6'}
 
   '@fortawesome/fontawesome-svg-core@1.2.36':
     resolution: {integrity: sha512-YUcsLQKYb6DmaJjIHdDWpBIGCcyE/W+p/LMGvjQem55Mm2XWVAP5kWTMKWLv9lwpCVjpLxPyOMOyUocP1GxrtA==}
     engines: {node: '>=6'}
 
-  '@fortawesome/pro-duotone-svg-icons@5.15.4':
-    resolution: {integrity: sha512-PQeY64u1U3bENpekjkkVvk67zNA27by2bhh6Y16oiNI6G/AvIRfgAszcHan/kk62BssjY76EX3LL5rnxM6Gasw==}
+  '@fortawesome/pro-duotone-svg-icons@https://harding.dev/vendor/fa-5.15.4/pro-duotone-svg-icons-5.15.4.tgz':
+    resolution: {integrity: sha512-PQeY64u1U3bENpekjkkVvk67zNA27by2bhh6Y16oiNI6G/AvIRfgAszcHan/kk62BssjY76EX3LL5rnxM6Gasw==, tarball: https://harding.dev/vendor/fa-5.15.4/pro-duotone-svg-icons-5.15.4.tgz}
+    version: 5.15.4
     engines: {node: '>=6'}
 
-  '@fortawesome/pro-light-svg-icons@5.15.4':
-    resolution: {integrity: sha512-+Hk1YVmuk+1TYhbRTD4WhabQhWuK/DG8IVGO+iXM5A4OW1D6rHFHr8rt9JNc7iybXFQWY7HuCRPoVXdCm4YZ0A==}
+  '@fortawesome/pro-light-svg-icons@https://harding.dev/vendor/fa-5.15.4/pro-light-svg-icons-5.15.4.tgz':
+    resolution: {integrity: sha512-+Hk1YVmuk+1TYhbRTD4WhabQhWuK/DG8IVGO+iXM5A4OW1D6rHFHr8rt9JNc7iybXFQWY7HuCRPoVXdCm4YZ0A==, tarball: https://harding.dev/vendor/fa-5.15.4/pro-light-svg-icons-5.15.4.tgz}
+    version: 5.15.4
     engines: {node: '>=6'}
 
-  '@fortawesome/pro-regular-svg-icons@5.15.4':
-    resolution: {integrity: sha512-LN9wOPIISKg3jZBbAuMm6YcsCiMRzTcpVkotLonRuzDmw0OLszUPCHZ6vB5hEnOC7g6IIOwOOnV12fW0V8IS9Q==}
+  '@fortawesome/pro-regular-svg-icons@https://harding.dev/vendor/fa-5.15.4/pro-regular-svg-icons-5.15.4.tgz':
+    resolution: {integrity: sha512-LN9wOPIISKg3jZBbAuMm6YcsCiMRzTcpVkotLonRuzDmw0OLszUPCHZ6vB5hEnOC7g6IIOwOOnV12fW0V8IS9Q==, tarball: https://harding.dev/vendor/fa-5.15.4/pro-regular-svg-icons-5.15.4.tgz}
+    version: 5.15.4
     engines: {node: '>=6'}
 
-  '@fortawesome/pro-solid-svg-icons@5.15.4':
-    resolution: {integrity: sha512-ZlSg/RyAlwYJcsJlw2WfZSeOJ8GMKwIQ3ZY+GNFRZ+7pF+RRXxyZp2WIgUKhPK/M43SfSou6R6XdKZyz2xVVEQ==}
+  '@fortawesome/pro-solid-svg-icons@https://harding.dev/vendor/fa-5.15.4/pro-solid-svg-icons-5.15.4.tgz':
+    resolution: {integrity: sha512-ZlSg/RyAlwYJcsJlw2WfZSeOJ8GMKwIQ3ZY+GNFRZ+7pF+RRXxyZp2WIgUKhPK/M43SfSou6R6XdKZyz2xVVEQ==, tarball: https://harding.dev/vendor/fa-5.15.4/pro-solid-svg-icons-5.15.4.tgz}
+    version: 5.15.4
     engines: {node: '>=6'}
 
   '@fortawesome/react-fontawesome@0.2.6':
@@ -4970,25 +4975,25 @@ snapshots:
 
   '@fortawesome/fontawesome-common-types@0.2.36': {}
 
-  '@fortawesome/fontawesome-pro@5.15.4': {}
+  '@fortawesome/fontawesome-pro@https://harding.dev/vendor/fa-5.15.4/fontawesome-pro-5.15.4.tgz': {}
 
   '@fortawesome/fontawesome-svg-core@1.2.36':
     dependencies:
       '@fortawesome/fontawesome-common-types': 0.2.36
 
-  '@fortawesome/pro-duotone-svg-icons@5.15.4':
+  '@fortawesome/pro-duotone-svg-icons@https://harding.dev/vendor/fa-5.15.4/pro-duotone-svg-icons-5.15.4.tgz':
     dependencies:
       '@fortawesome/fontawesome-common-types': 0.2.36
 
-  '@fortawesome/pro-light-svg-icons@5.15.4':
+  '@fortawesome/pro-light-svg-icons@https://harding.dev/vendor/fa-5.15.4/pro-light-svg-icons-5.15.4.tgz':
     dependencies:
       '@fortawesome/fontawesome-common-types': 0.2.36
 
-  '@fortawesome/pro-regular-svg-icons@5.15.4':
+  '@fortawesome/pro-regular-svg-icons@https://harding.dev/vendor/fa-5.15.4/pro-regular-svg-icons-5.15.4.tgz':
     dependencies:
       '@fortawesome/fontawesome-common-types': 0.2.36
 
-  '@fortawesome/pro-solid-svg-icons@5.15.4':
+  '@fortawesome/pro-solid-svg-icons@https://harding.dev/vendor/fa-5.15.4/pro-solid-svg-icons-5.15.4.tgz':
     dependencies:
       '@fortawesome/fontawesome-common-types': 0.2.36
 
